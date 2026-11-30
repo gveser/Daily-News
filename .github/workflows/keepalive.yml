@@ -15,4 +15,4 @@ jobs:
       - name: Re-enable build workflow
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: gh workflow enable "YOUR-FILENAME-HERE.yml" --repo ${{ github.repository }}
+        run: gh workflow enable "pages.yml" --repo ${{ github.repository }}
